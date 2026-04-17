@@ -1,0 +1,28 @@
+const projetos = [
+  {
+    nome: "Portfólio Pessoal",
+    descricao: "Meu primeiro site profissional desenvolvido com HTML, CSS e JavaScript."
+  },
+  {
+    nome: "Lista de Tarefas",
+    descricao: "Aplicação simples para organizar tarefas do dia a dia."
+  },
+  {
+    nome: "Calculadora",
+    descricao: "Calculadora básica utilizando JavaScript."
+  }
+];
+
+const container = document.getElementById("lista-projetos");
+
+projetos.forEach(projeto => {
+  const card = document.createElement("div");
+  card.classList.add("card");
+
+  card.innerHTML = `
+    <h3>${projeto.nome}</h3>
+    <p>${projeto.descricao}</p>
+  `;
+
+  container.appendChild(card);
+});
